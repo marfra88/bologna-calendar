@@ -356,14 +356,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-03/12/26-Virtus Bologna-Partizan Mozz
  art Bet Belgrade@github.com
-SEQUENCE:1
-DTSTAMP:20261029T224535Z
-LAST-MODIFIED:20261029T224535Z
+SEQUENCE:2
+DTSTAMP:20261204T075636Z
+LAST-MODIFIED:20261204T075636Z
 DTSTART;TZID=Europe/Helsinki:20261203T220000
 DTEND;TZID=Europe/Helsinki:20261204T000000
-SUMMARY:Virtus Bologna – Partizan Mozzart Bet Belgrade
+SUMMARY:Virtus Bologna – Partizan Mozzart Bet Belgrade 83–89
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 15\n📍 Bologna\, Italy
-  — PALADOZZA\n🕘 Orario: 22:00 (Europe/Helsinki)
+  — PALADOZZA\n🕘 Orario: 22:00 (Europe/Helsinki)\nRisultato finale: 8
+ 3–89
 LOCATION:Bologna\, Italy — PALADOZZA
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
