@@ -333,15 +333,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-serie-a-serie-a::Football_Match::839fd8be82ae470d8d25b4
  6a98ccdd22@github.com
-SEQUENCE:5
-DTSTAMP:20261204T205151Z
-LAST-MODIFIED:20261204T205151Z
+SEQUENCE:6
+DTSTAMP:20261205T074806Z
+LAST-MODIFIED:20261205T074806Z
 DTSTART;TZID=Europe/Helsinki:20261204T214500
 DTEND;TZID=Europe/Helsinki:20261204T234500
-SUMMARY:Bologna – Roma
+SUMMARY:Bologna – Roma 1–0
 DESCRIPTION:🏆 Competizione: Serie A Enilive 2026/27\n📅 14ª giornata\
  n🏟️ Stadio: Renato Dall'Ara\n📺 Diretta TV: ⬛ DAZN\n🕘 Orario:
-  21:45 (Europe/Helsinki)
+  21:45 (Europe/Helsinki)\nRisultato finale: 1–0
 LOCATION:Renato Dall'Ara
 URL:https://www.legaseriea.it/serie-a/calendario-risultati
 STATUS:CONFIRMED
