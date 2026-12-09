@@ -459,14 +459,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-champions-league-italian-teams-2049645@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141328Z
-LAST-MODIFIED:20260924T141328Z
+SEQUENCE:5
+DTSTAMP:20261209T112448Z
+LAST-MODIFIED:20261209T112448Z
 DTSTART;TZID=Europe/Helsinki:20261208T220000
 DTEND;TZID=Europe/Helsinki:20261209T000000
-SUMMARY:Roma – Sporting CP
+SUMMARY:Roma – Sporting CP 0–0
 DESCRIPTION:🏆 UEFA Champions League 2026/27\n📅 Fase campionato\n📍 
- Rome\, Italy\n🕘 Orario: 22:00 (Europe/Helsinki)
+ Rome\, Italy\n🕘 Orario: 22:00 (Europe/Helsinki)\nRisultato finale: 0
+ –0
 LOCATION:Rome\, Italy
 URL:https://www.uefa.com/
 STATUS:CONFIRMED
@@ -478,14 +479,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-champions-league-italian-teams-2049648@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141328Z
-LAST-MODIFIED:20260924T141328Z
+SEQUENCE:5
+DTSTAMP:20261209T112448Z
+LAST-MODIFIED:20261209T112448Z
 DTSTART;TZID=Europe/Helsinki:20261208T220000
 DTEND;TZID=Europe/Helsinki:20261209T000000
-SUMMARY:Napoli – Club Brugge
+SUMMARY:Napoli – Club Brugge 2–1
 DESCRIPTION:🏆 UEFA Champions League 2026/27\n📅 Fase campionato\n📍 
- Naples\, Italy\n🕘 Orario: 22:00 (Europe/Helsinki)
+ Naples\, Italy\n🕘 Orario: 22:00 (Europe/Helsinki)\nRisultato finale: 2
+ –1
 LOCATION:Naples\, Italy
 URL:https://www.uefa.com/
 STATUS:CONFIRMED
