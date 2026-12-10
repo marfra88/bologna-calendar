@@ -166,14 +166,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-conference-league-italian-teams-2050392@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141332Z
-LAST-MODIFIED:20260924T141332Z
+SEQUENCE:5
+DTSTAMP:20261210T224655Z
+LAST-MODIFIED:20261210T224655Z
 DTSTART;TZID=Europe/Helsinki:20261210T194500
 DTEND;TZID=Europe/Helsinki:20261210T214500
-SUMMARY:Riga – Atalanta
+SUMMARY:Riga – Atalanta 1–6
 DESCRIPTION:🏆 UEFA Conference League 2026/27\n📅 Fase campionato\n📍
-  Riga\, LVA\n🕘 Orario: 19:45 (Europe/Helsinki)
+  Riga\, LVA\n🕘 Orario: 19:45 (Europe/Helsinki)\nRisultato finale: 1–
+ 6
 LOCATION:Riga\, LVA
 URL:https://www.uefa.com/
 STATUS:CONFIRMED

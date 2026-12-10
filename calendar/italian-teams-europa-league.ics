@@ -253,14 +253,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-europa-league-italian-teams-2050162@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141329Z
-LAST-MODIFIED:20260924T141329Z
+SEQUENCE:5
+DTSTAMP:20261210T224651Z
+LAST-MODIFIED:20261210T224651Z
 DTSTART;TZID=Europe/Helsinki:20261210T194500
 DTEND;TZID=Europe/Helsinki:20261210T214500
-SUMMARY:H. Beer-Sheva – Juventus
+SUMMARY:H. Beer-Sheva – Juventus 1–5
 DESCRIPTION:🏆 UEFA Europa League 2026/27\n📅 Fase campionato\n📍 Buc
- harest\, Romania\n🕘 Orario: 19:45 (Europe/Helsinki)
+ harest\, Romania\n🕘 Orario: 19:45 (Europe/Helsinki)\nRisultato finale:
+  1–5
 LOCATION:Bucharest\, Romania
 URL:https://www.uefa.com/
 STATUS:CONFIRMED
@@ -272,14 +273,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-europa-league-italian-teams-2050149@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141329Z
-LAST-MODIFIED:20260924T141329Z
+SEQUENCE:5
+DTSTAMP:20261210T224651Z
+LAST-MODIFIED:20261210T224651Z
 DTSTART;TZID=Europe/Helsinki:20261210T220000
 DTEND;TZID=Europe/Helsinki:20261211T000000
-SUMMARY:Milan – Sunderland
+SUMMARY:Milan – Sunderland 3–0
 DESCRIPTION:🏆 UEFA Europa League 2026/27\n📅 Fase campionato\n📍 Mil
- an\, Italy\n🕘 Orario: 22:00 (Europe/Helsinki)
+ an\, Italy\n🕘 Orario: 22:00 (Europe/Helsinki)\nRisultato finale: 3–0
 LOCATION:Milan\, Italy
 URL:https://www.uefa.com/
 STATUS:CONFIRMED
