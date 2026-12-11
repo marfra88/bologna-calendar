@@ -377,15 +377,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-11/12/26-Virtus Bologna-Maccabi Rapyd
   Tel Aviv@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20261211T213000
 DTEND;TZID=Europe/Helsinki:20261211T233000
 SUMMARY:Virtus Bologna – Maccabi Rapyd Tel Aviv
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 16\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -397,15 +397,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-15/12/26-Virtus Bologna-LDLC ASvel Vi
  lleurbanne@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20261215T213000
 DTEND;TZID=Europe/Helsinki:20261215T233000
 SUMMARY:Virtus Bologna – LDLC ASVEL Villeurbanne
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 17\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -437,15 +437,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-22/12/26-Virtus Bologna-Real Madrid@g
  ithub.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20261222T213000
 DTEND;TZID=Europe/Helsinki:20261222T233000
 SUMMARY:Virtus Bologna – Real Madrid
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 19\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -457,15 +457,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-30/12/26-Virtus Bologna-Armani Olimpi
  a Milan@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20261230T213000
 DTEND;TZID=Europe/Helsinki:20261230T233000
 SUMMARY:Virtus Bologna – Armani Olimpia Milan
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 20\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -498,15 +498,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-12/01/27-Virtus Bologna-Anadolu Efes 
  Istanbul@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20270112T213000
 DTEND;TZID=Europe/Helsinki:20270112T233000
 SUMMARY:Virtus Bologna – Anadolu Efes Istanbul
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 22\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -518,15 +518,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-15/01/27-Virtus Bologna-FC Barcelona@
  github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20270115T213000
 DTEND;TZID=Europe/Helsinki:20270115T233000
 SUMMARY:Virtus Bologna – FC Barcelona
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 23\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -558,15 +558,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-28/01/27-Virtus Bologna-Paris Basketb
  all@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20270128T213000
 DTEND;TZID=Europe/Helsinki:20270128T233000
 SUMMARY:Virtus Bologna – Paris Basketball
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 25\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -619,15 +619,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-11/02/27-Virtus Bologna-FC Bayern Mun
  ich@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20270211T213000
 DTEND;TZID=Europe/Helsinki:20270211T233000
 SUMMARY:Virtus Bologna – FC Bayern Munich
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 28\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -639,15 +639,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-04/03/27-Virtus Bologna-Hapoel Ibi Te
  l Aviv@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20270304T213000
 DTEND;TZID=Europe/Helsinki:20270304T233000
 SUMMARY:Virtus Bologna – Hapoel IBI Tel Aviv
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 29\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -659,15 +659,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-09/03/27-Virtus Bologna-Fenerbahce Ta
  rfin Istanbul@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20270309T213000
 DTEND;TZID=Europe/Helsinki:20270309T233000
 SUMMARY:Virtus Bologna – Fenerbahce Tarfin Istanbul
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 30\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -759,15 +759,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-31/03/27-Virtus Bologna-Crvena Zvezda
   Meridianbet Belgrade@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20270331T213000
 DTEND;TZID=Europe/Helsinki:20270331T233000
 SUMMARY:Virtus Bologna – Crvena Zvezda Meridianbet Belgrade
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 35\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -780,15 +780,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-06/04/27-Virtus Bologna-Valencia Bask
  et@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261211T150813Z
+LAST-MODIFIED:20261211T150813Z
 DTSTART;TZID=Europe/Helsinki:20270406T213000
 DTEND;TZID=Europe/Helsinki:20270406T233000
 SUMMARY:Virtus Bologna – Valencia Basket
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 36\n📍 Bologna\, Italy
-  — VIRTUS ARENA\n🕘 Orario: 21:30 (Europe/Helsinki)
-LOCATION:Bologna\, Italy — VIRTUS ARENA
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
 BEGIN:VALARM
