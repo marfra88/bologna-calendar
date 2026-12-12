@@ -377,14 +377,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-11/12/26-Virtus Bologna-Maccabi Rapyd
   Tel Aviv@github.com
-SEQUENCE:5
-DTSTAMP:20261211T150813Z
-LAST-MODIFIED:20261211T150813Z
+SEQUENCE:6
+DTSTAMP:20261212T093616Z
+LAST-MODIFIED:20261212T093616Z
 DTSTART;TZID=Europe/Helsinki:20261211T213000
 DTEND;TZID=Europe/Helsinki:20261211T233000
-SUMMARY:Virtus Bologna – Maccabi Rapyd Tel Aviv
+SUMMARY:Virtus Bologna – Maccabi Rapyd Tel Aviv 100–87
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 16\n📍 Bologna\, Italy
-  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)\nRisultato finale:
+  100–87
 LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
