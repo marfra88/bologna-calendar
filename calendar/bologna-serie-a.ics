@@ -354,15 +354,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-serie-a-serie-a::Football_Match::b163589825fa4344940bd2
  c74e7eee29@github.com
-SEQUENCE:4
-DTSTAMP:20260925T213550Z
-LAST-MODIFIED:20260925T213550Z
+SEQUENCE:5
+DTSTAMP:20261213T042751Z
+LAST-MODIFIED:20261213T042751Z
 DTSTART;TZID=Europe/Helsinki:20261212T214500
 DTEND;TZID=Europe/Helsinki:20261212T234500
-SUMMARY:Como – Bologna
+SUMMARY:Como – Bologna 2–1
 DESCRIPTION:🏆 Competizione: Serie A Enilive 2026/27\n📅 15ª giornata\
  n🏟️ Stadio: Giuseppe Sinigaglia\n📺 Diretta TV: ⬛ DAZN | 🔵 SK
- Y\n🕘 Orario: 21:45 (Europe/Helsinki)
+ Y\n🕘 Orario: 21:45 (Europe/Helsinki)\nRisultato finale: 2–1
 LOCATION:Giuseppe Sinigaglia
 URL:https://www.legaseriea.it/serie-a/calendario-risultati
 STATUS:CONFIRMED
