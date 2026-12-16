@@ -48,15 +48,15 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:sports-calendar-coppa-italia-serie-a::Football_Match::092d872486fc462f9
  569fd5027fd13e1@github.com
-SEQUENCE:8
-DTSTAMP:20261214T140809Z
-LAST-MODIFIED:20261214T140809Z
+SEQUENCE:9
+DTSTAMP:20261216T083458Z
+LAST-MODIFIED:20261216T083458Z
 DTSTART;TZID=Europe/Helsinki:20261215T220000
 DTEND;TZID=Europe/Helsinki:20261216T000000
-SUMMARY:Bologna – Palermo
+SUMMARY:Bologna – Palermo 1–1
 DESCRIPTION:🏆 Competizione: Coppa Italia Frecciarossa 2026/27\n📅 Otta
  vi di finale\n🏟️ Stadio: Renato Dall'Ara\n📺 Diretta TV: Italia 1\
- n🕘 Orario: 22:00 (Europe/Helsinki)
+ n🕘 Orario: 22:00 (Europe/Helsinki)\nRisultato finale: 1–1
 LOCATION:Renato Dall'Ara
 URL:https://www.legaseriea.it/serie-a/calendario-risultati
 STATUS:CONFIRMED

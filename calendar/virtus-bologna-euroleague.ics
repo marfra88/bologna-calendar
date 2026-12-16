@@ -398,14 +398,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-15/12/26-Virtus Bologna-LDLC ASvel Vi
  lleurbanne@github.com
-SEQUENCE:5
-DTSTAMP:20261211T150813Z
-LAST-MODIFIED:20261211T150813Z
+SEQUENCE:6
+DTSTAMP:20261216T083459Z
+LAST-MODIFIED:20261216T083459Z
 DTSTART;TZID=Europe/Helsinki:20261215T213000
 DTEND;TZID=Europe/Helsinki:20261215T233000
-SUMMARY:Virtus Bologna – LDLC ASVEL Villeurbanne
+SUMMARY:Virtus Bologna – LDLC ASVEL Villeurbanne 96–83
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 17\n📍 Bologna\, Italy
-  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)\nRisultato finale:
+  96–83
 LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED

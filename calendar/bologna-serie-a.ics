@@ -459,15 +459,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-serie-a-serie-a::Football_Match::0bfce1e871a34d1abdabba
  dcf3bf5ff8@github.com
-SEQUENCE:5
-DTSTAMP:20261128T075036Z
-LAST-MODIFIED:20261128T075036Z
-DTSTART;TZID=Europe/Helsinki:20270117T010000
-DTEND;TZID=Europe/Helsinki:20270117T030000
+SEQUENCE:6
+DTSTAMP:20261216T083457Z
+LAST-MODIFIED:20261216T083457Z
+DTSTART;TZID=Europe/Helsinki:20270116T190000
+DTEND;TZID=Europe/Helsinki:20270116T210000
 SUMMARY:Lazio – Bologna
 DESCRIPTION:🏆 Competizione: Serie A Enilive 2026/27\n📅 20ª giornata\
- n🏟️ Stadio: Olimpico\n📺 Diretta TV: ⬛ DAZN | 🔵 SKY\n🕘 Ora
- rio: 01:00 (Europe/Helsinki)
+ n🏟️ Stadio: Olimpico\n📺 Diretta TV: ⬛ DAZN\n🕘 Orario: 19:00 
+ (Europe/Helsinki)
 LOCATION:Olimpico
 URL:https://www.legaseriea.it/serie-a/calendario-risultati
 STATUS:CONFIRMED
@@ -480,15 +480,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-serie-a-serie-a::Football_Match::d3d202a88962412088112f
  2540ed7e82@github.com
-SEQUENCE:5
-DTSTAMP:20261128T075036Z
-LAST-MODIFIED:20261128T075036Z
-DTSTART;TZID=Europe/Helsinki:20270124T010000
-DTEND;TZID=Europe/Helsinki:20270124T030000
+SEQUENCE:6
+DTSTAMP:20261216T083457Z
+LAST-MODIFIED:20261216T083457Z
+DTSTART;TZID=Europe/Helsinki:20270122T214500
+DTEND;TZID=Europe/Helsinki:20270122T234500
 SUMMARY:Bologna – Atalanta
 DESCRIPTION:🏆 Competizione: Serie A Enilive 2026/27\n📅 21ª giornata\
  n🏟️ Stadio: Renato Dall'Ara\n📺 Diretta TV: ⬛ DAZN\n🕘 Orario:
-  01:00 (Europe/Helsinki)
+  21:45 (Europe/Helsinki)
 LOCATION:Renato Dall'Ara
 URL:https://www.legaseriea.it/serie-a/calendario-risultati
 STATUS:CONFIRMED
