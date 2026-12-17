@@ -186,14 +186,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-conference-league-italian-teams-2050399@github.com
-SEQUENCE:4
-DTSTAMP:20260924T141332Z
-LAST-MODIFIED:20260924T141332Z
+SEQUENCE:5
+DTSTAMP:20261217T220638Z
+LAST-MODIFIED:20261217T220638Z
 DTSTART;TZID=Europe/Helsinki:20261217T220000
 DTEND;TZID=Europe/Helsinki:20261218T000000
-SUMMARY:Atalanta – Mjällby
+SUMMARY:Atalanta – Mjällby 4–0
 DESCRIPTION:🏆 UEFA Conference League 2026/27\n📅 Fase campionato\n📍
-  Bergamo\, Italy\n🕘 Orario: 22:00 (Europe/Helsinki)
+  Bergamo\, Italy\n🕘 Orario: 22:00 (Europe/Helsinki)\nRisultato finale:
+  4–0
 LOCATION:Bergamo\, Italy
 URL:https://www.uefa.com/
 STATUS:CONFIRMED
