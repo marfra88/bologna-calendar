@@ -419,14 +419,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-18/12/26-FC Barcelona-Virtus Bologna@
  github.com
-SEQUENCE:4
-DTSTAMP:20260924T141319Z
-LAST-MODIFIED:20260924T141319Z
+SEQUENCE:5
+DTSTAMP:20261218T215944Z
+LAST-MODIFIED:20261218T215944Z
 DTSTART;TZID=Europe/Helsinki:20261218T214500
 DTEND;TZID=Europe/Helsinki:20261218T234500
-SUMMARY:FC Barcelona – Virtus Bologna
+SUMMARY:FC Barcelona – Virtus Bologna 97–106
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 18\n📍 Barcelona\, Spa
- in — PALAU BLAUGRANA\n🕘 Orario: 21:45 (Europe/Helsinki)
+ in — PALAU BLAUGRANA\n🕘 Orario: 21:45 (Europe/Helsinki)\nRisultato f
+ inale: 97–106
 LOCATION:Barcelona\, Spain — PALAU BLAUGRANA
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
