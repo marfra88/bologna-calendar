@@ -440,14 +440,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sports-calendar-virtus-euroleague-22/12/26-Virtus Bologna-Real Madrid@g
  ithub.com
-SEQUENCE:5
-DTSTAMP:20261211T150813Z
-LAST-MODIFIED:20261211T150813Z
+SEQUENCE:6
+DTSTAMP:20261222T230824Z
+LAST-MODIFIED:20261222T230824Z
 DTSTART;TZID=Europe/Helsinki:20261222T213000
 DTEND;TZID=Europe/Helsinki:20261222T233000
-SUMMARY:Virtus Bologna – Real Madrid
+SUMMARY:Virtus Bologna – Real Madrid 113–105
 DESCRIPTION:🏆 EuroLeague 2026/27\n📅 Matchday 19\n📍 Bologna\, Italy
-  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)
+  — UNIPOL HALL\n🕘 Orario: 21:30 (Europe/Helsinki)\nRisultato finale:
+  113–105
 LOCATION:Bologna\, Italy — UNIPOL HALL
 URL:https://www.euroleaguebasketball.net/euroleague/
 STATUS:CONFIRMED
